@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <header>
+    <h1>Welcome to Your Personal Finance Tracker</h1>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <section id="transactionSection">
+    <h2>Add a New Transaction</h2>
+    <form id="transactionForm">
+      <div>
+        <input type="text" id="description" placeholder="Description" required />
+      </div>
+      <div>
+        <input type="number" id="amount" placeholder="Amount" required />
+      </div>
+      <div>
+        <select id="type">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        
+      </div>
+      <button type="submit">Add Transaction</button>
+    </form>
+  </section>
+  <section id="financialSummary">
+    <h2>Financial Summary</h2>
+    <div id="summary">
+      <p><strong>Total Income:</strong> $0</p>
+      <p><strong>Total Expenses:</strong> $0</p>
+      <p><strong>Balance:</strong> $0</p>
+    </div>
+  </section>
+  <section id="transactionsSection">
+    <h2>Your Transactions</h2>
+    <div id="transactionsList"></div>
+  </section>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
